@@ -64,6 +64,7 @@ Also searched as: ES: dividir Markdown en chunks para RAG / PT: dividir Markdown
 - **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/frlkv)** — PDF/Word/HTML to chunks (doc2md Pro)
 
 <!-- mcp-name: io.github.tidybytetools/md-chunk-lite -->
+<!-- mcp-name: com.tidybytetools/md-chunk-lite -->
 
 ## Install
 
