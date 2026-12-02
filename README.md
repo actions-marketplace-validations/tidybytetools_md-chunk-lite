@@ -13,6 +13,9 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/md-chunk-lite/blob/main/LICENSE)
 [![Version](https://img.shields.io/github/v/release/tidybytetools/md-chunk-lite?label=version)](https://github.com/tidybytetools/md-chunk-lite/releases)
 [![Apify](https://apify.com/actor-badge?actor=tidybytetools/markdown-rag-chunker)](https://apify.com/tidybytetools/markdown-rag-chunker?ref=readme)
+[![PyPI](https://img.shields.io/pypi/v/md-chunk-lite)](https://pypi.org/project/md-chunk-lite/)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tidybytetools/md-chunk-lite/badge)](https://scorecard.dev/viewer/?uri=github.com/tidybytetools/md-chunk-lite)
+[![Glama](https://glama.ai/mcp/servers/tidybytetools/md-chunk-lite/badges/score.svg)](https://glama.ai/mcp/servers/tidybytetools/md-chunk-lite)
 
 Free tool that splits Markdown into chunks by heading. Every chunk knows its heading path and the line numbers it came from.
 
