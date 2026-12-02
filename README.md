@@ -16,6 +16,8 @@
 
 Free tool that splits Markdown into chunks by heading. Every chunk knows its heading path and the line numbers it came from.
 
+Need it in the cloud with no install? The pay-per-use version is on [Apify](https://apify.com/tidybytetools/markdown-rag-chunker?ref=readme).
+
 ## Example
 
 Input:
@@ -58,7 +60,7 @@ Also searched as: ES: dividir Markdown en chunks para RAG / PT: dividir Markdown
 ## Links
 
 - **[Website](https://tidybytetools.github.io/tools/markdown-chunker/)** — product page with prices and options
-- **[Apify (no-install cloud version)](https://apify.com/tidybytetools/markdown-rag-chunker)** — pay only for what you use
+- **[Apify (no-install cloud version)](https://apify.com/tidybytetools/markdown-rag-chunker?ref=readme)** — pay only for what you use
 - **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/frlkv)** — PDF/Word/HTML to chunks (doc2md Pro)
 
 <!-- mcp-name: io.github.tidybytetools/md-chunk-lite -->
