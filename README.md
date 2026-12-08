@@ -9,6 +9,9 @@
 
 # md-chunk-lite
 
+**Install in Claude Code:** `claude mcp add md-chunk-lite -- uvx md-chunk-lite mcp`  
+**Use it when you ask:** "Split this Markdown file into chunks by heading."
+
 [![Tests](https://github.com/tidybytetools/md-chunk-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/md-chunk-lite/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/md-chunk-lite/blob/main/LICENSE)
 [![Version](https://img.shields.io/github/v/release/tidybytetools/md-chunk-lite?label=version)](https://github.com/tidybytetools/md-chunk-lite/releases)
