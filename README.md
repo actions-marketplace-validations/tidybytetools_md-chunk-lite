@@ -57,7 +57,7 @@ Output from an actual run (3 chunks, with heading path, line numbers, and text):
 
 A code block or table is not cut in the middle when it fits.
 
-Need PDF, Word or web page files turned into chunks (with page numbers for PDFs), or whole folders? The paid doc2md does that: **[doc2md on Gumroad](https://tidybyte.gumroad.com/l/frlkv)**
+Need PDF, Word or web page files turned into chunks (with page numbers for PDFs), or whole folders? The paid doc2md does that: **[doc2md on Gumroad](https://tidybyte.gumroad.com/l/frlkv?utm_source=github&utm_medium=readme&utm_campaign=md-chunk-lite)**
 
 Good for AI search (RAG), embeddings, and docs bots. Plain code, not AI, so the same file always gives the same chunks. Runs on your own computer. MIT license. Python 3.10 or newer, on Windows, Mac and Linux.
 
@@ -65,9 +65,9 @@ Also searched as: ES: dividir Markdown en chunks para RAG / PT: dividir Markdown
 
 ## Links
 
-- **[Website](https://tidybytetools.com/tools/markdown-chunker/)** — product page with prices and options
+- **[Website](https://tidybytetools.com/tools/markdown-chunker/?utm_source=github&utm_medium=readme&utm_campaign=md-chunk-lite)** — product page with prices and options
 - **[Apify (no-install cloud version)](https://apify.com/tidybytetools/markdown-rag-chunker?ref=readme)** — pay only for what you use
-- **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/frlkv)** — PDF/Word/HTML to chunks (doc2md Pro)
+- **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/frlkv?utm_source=github&utm_medium=readme&utm_campaign=md-chunk-lite)** — PDF/Word/HTML to chunks (doc2md Pro)
 
 <!-- mcp-name: io.github.tidybytetools/md-chunk-lite -->
 <!-- mcp-name: com.tidybytetools/md-chunk-lite -->
@@ -172,7 +172,7 @@ Options:
 
 ## Lite vs paid
 
-| | md-chunk-lite (free) | [doc2md](https://tidybyte.gumroad.com/l/frlkv) (paid) |
+| | md-chunk-lite (free) | [doc2md](https://tidybyte.gumroad.com/l/frlkv?utm_source=github&utm_medium=readme&utm_campaign=md-chunk-lite) (paid) |
 |---|---|---|
 | Reads | Markdown and text files | PDF, Word (.docx) and HTML |
 | Chunks with the heading path | yes | yes |
