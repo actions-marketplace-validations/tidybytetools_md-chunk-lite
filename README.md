@@ -20,6 +20,8 @@
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tidybytetools/md-chunk-lite/badge)](https://scorecard.dev/viewer/?uri=github.com/tidybytetools/md-chunk-lite)
 [![Glama](https://glama.ai/mcp/servers/tidybytetools/md-chunk-lite/badges/score.svg)](https://glama.ai/mcp/servers/tidybytetools/md-chunk-lite)
 
+🌐 [English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+
 Free tool that splits Markdown into chunks by heading. Every chunk knows its heading path and the line numbers it came from.
 
 Need it in the cloud with no install? The pay-per-use version is on [Apify](https://apify.com/tidybytetools/markdown-rag-chunker?ref=readme).
