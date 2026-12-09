@@ -9,6 +9,11 @@
 
 # md-chunk-lite
 
+<!-- tbt-top-cta -->
+[![Run it hosted, no install](https://img.shields.io/badge/Run%20it%20hosted-no%20install-0b7285?style=for-the-badge)](https://apify.com/tidybytetools/markdown-rag-chunker?ref=readme_top_button)
+
+**One-line install:** `pipx install md-chunk-lite` (or `pip install md-chunk-lite`). Hosted runs are pay per use on Apify. Apify's free plan includes monthly credit, enough to try it.
+
 **Install in Claude Code:** `claude mcp add md-chunk-lite -- uvx md-chunk-lite mcp`  
 **Use it when you ask:** "Split this Markdown file into chunks by heading."
 
