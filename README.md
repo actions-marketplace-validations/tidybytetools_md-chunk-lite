@@ -9,12 +9,27 @@
 
 # md-chunk-lite
 
+<!-- tbt-top-cta -->
+[![Run it hosted, no install](https://img.shields.io/badge/Run%20it%20hosted-no%20install-0b7285?style=for-the-badge)](https://apify.com/tidybytetools/markdown-rag-chunker?ref=readme_top_button)
+
+**One-line install:** `pipx install md-chunk-lite` (or `pip install md-chunk-lite`). Hosted runs are pay per use on Apify. Apify's free plan includes monthly credit, enough to try it.
+
+**Install in Claude Code:** `claude mcp add md-chunk-lite -- uvx md-chunk-lite mcp`  
+**Use it when you ask:** "Split this Markdown file into chunks by heading."
+
 [![Tests](https://github.com/tidybytetools/md-chunk-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/md-chunk-lite/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/md-chunk-lite/blob/main/LICENSE)
 [![Version](https://img.shields.io/github/v/release/tidybytetools/md-chunk-lite?label=version)](https://github.com/tidybytetools/md-chunk-lite/releases)
-[![Apify](https://apify.com/actor-badge?actor=tidybytetools/markdown-rag-chunker)](https://apify.com/tidybytetools/markdown-rag-chunker)
+[![Apify](https://apify.com/actor-badge?actor=tidybytetools/markdown-rag-chunker)](https://apify.com/tidybytetools/markdown-rag-chunker?ref=readme)
+[![PyPI](https://img.shields.io/pypi/v/md-chunk-lite)](https://pypi.org/project/md-chunk-lite/)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tidybytetools/md-chunk-lite/badge)](https://scorecard.dev/viewer/?uri=github.com/tidybytetools/md-chunk-lite)
+[![Glama](https://glama.ai/mcp/servers/tidybytetools/md-chunk-lite/badges/score.svg)](https://glama.ai/mcp/servers/tidybytetools/md-chunk-lite)
+
+🌐 [English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Free tool that splits Markdown into chunks by heading. Every chunk knows its heading path and the line numbers it came from.
+
+Need it in the cloud with no install? The pay-per-use version is on [Apify](https://apify.com/tidybytetools/markdown-rag-chunker?ref=readme).
 
 ## Example
 
@@ -49,7 +64,7 @@ Output from an actual run (3 chunks, with heading path, line numbers, and text):
 
 A code block or table is not cut in the middle when it fits.
 
-Need PDF, Word or web page files turned into chunks (with page numbers for PDFs), or whole folders? The paid doc2md does that: **[doc2md on Gumroad](https://tidybyte.gumroad.com/l/frlkv)**
+Need PDF, Word or web page files turned into chunks (with page numbers for PDFs), or whole folders? The paid doc2md does that: **[doc2md on Gumroad](https://tidybyte.gumroad.com/l/frlkv?utm_source=github&utm_medium=readme&utm_campaign=md-chunk-lite)**
 
 Good for AI search (RAG), embeddings, and docs bots. Plain code, not AI, so the same file always gives the same chunks. Runs on your own computer. MIT license. Python 3.10 or newer, on Windows, Mac and Linux.
 
@@ -57,11 +72,12 @@ Also searched as: ES: dividir Markdown en chunks para RAG / PT: dividir Markdown
 
 ## Links
 
-- **[Website](https://tidybytetools.github.io/tools/markdown-chunker/)** — product page with prices and options
-- **[Apify (no-install cloud version)](https://apify.com/tidybytetools/markdown-rag-chunker)** — pay only for what you use
-- **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/frlkv)** — PDF/Word/HTML to chunks (doc2md Pro)
+- **[Website](https://tidybytetools.com/tools/markdown-chunker/?utm_source=github&utm_medium=readme&utm_campaign=md-chunk-lite)** — product page with prices and options
+- **[Apify (no-install cloud version)](https://apify.com/tidybytetools/markdown-rag-chunker?ref=readme)** — pay only for what you use
+- **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/frlkv?utm_source=github&utm_medium=readme&utm_campaign=md-chunk-lite)** — PDF/Word/HTML to chunks (doc2md Pro)
 
 <!-- mcp-name: io.github.tidybytetools/md-chunk-lite -->
+<!-- mcp-name: com.tidybytetools/md-chunk-lite -->
 
 ## Install
 
@@ -163,7 +179,7 @@ Options:
 
 ## Lite vs paid
 
-| | md-chunk-lite (free) | [doc2md](https://tidybyte.gumroad.com/l/frlkv) (paid) |
+| | md-chunk-lite (free) | [doc2md](https://tidybyte.gumroad.com/l/frlkv?utm_source=github&utm_medium=readme&utm_campaign=md-chunk-lite) (paid) |
 |---|---|---|
 | Reads | Markdown and text files | PDF, Word (.docx) and HTML |
 | Chunks with the heading path | yes | yes |
