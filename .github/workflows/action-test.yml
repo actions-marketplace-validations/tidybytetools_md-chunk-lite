@@ -16,7 +16,7 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - id: mcl
         uses: ./
         with:
@@ -37,7 +37,7 @@ jobs:
     name: A big section warns but passes
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - id: mcl
         uses: ./
         with:
@@ -53,7 +53,7 @@ jobs:
     name: fail-on-split true fails the step
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - id: mcl
         uses: ./
         continue-on-error: true
@@ -70,7 +70,7 @@ jobs:
     name: No matching files fails the step
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - id: mcl
         uses: ./
         continue-on-error: true
@@ -83,7 +83,7 @@ jobs:
     name: fail-if-no-files false lets the step pass
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - id: mcl
         uses: ./
         with:
@@ -96,7 +96,7 @@ jobs:
     name: A bad setting fails the step
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - id: mcl
         uses: ./
         continue-on-error: true
@@ -110,7 +110,7 @@ jobs:
     name: Works with python-version set
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - id: mcl
         uses: ./
         with:
