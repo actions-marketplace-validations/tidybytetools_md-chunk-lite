@@ -31,7 +31,7 @@ classifiers = [
 ]
 
 [project.optional-dependencies]
-mcp = ["mcp>=1.10,<2"]
+mcp = ["mcp>=1.10,<3"]
 tokens = ["tiktoken>=0.7"]
 
 [project.urls]
